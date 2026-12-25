@@ -1,0 +1,6 @@
+{
+  "name": "Cyber Escape Room: The Dark Digital Mission",
+  "description": "Cinematic horror IT educational escape room game in Uzbek with 5 security levels, 15 interactive questions, dynamic synthesized soundtrack, and vault finale.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
